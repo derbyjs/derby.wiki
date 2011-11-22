@@ -3,3 +3,6 @@ If you have feedback, ideas, or suggestions, feel free to leave them below in th
 ## Feedback, ideas, and suggestions
 
 (Let us know what you think here!)
+
+Please allow, next to Stylus, for [Less](http://lesscss.org/) as an CSS styler.
+ 
