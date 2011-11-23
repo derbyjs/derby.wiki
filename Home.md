@@ -4,5 +4,6 @@ If you have feedback, ideas, or suggestions, feel free to leave them below in th
 
 (Let us know what you think here!)
 
+A guide to data persistance on MongoDB would be nice!
+
 Please allow, next to Stylus, for [Less](http://lesscss.org/) as an CSS styler.
- 
