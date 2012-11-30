@@ -1,10 +1,3 @@
-#Official Projects
-###[Derby Examples](https://github.com/codeparty/derby-examples)
-###[Racer](https://github.com/codeparty/racer)
-###[Racer DB Mongo](https://github.com/codeparty/racer-db-mongo)
-###[Derby UI Boot](https://github.com/codeparty/derby-ui-boot)
-
-#Community Projects
 ##Plugins, Extensions, Components
 ###[Authentication](https://github.com/lefnire/derby-auth)
 ###[Autosuggest](https://github.com/1N50MN14/derby-autosuggest)
@@ -23,3 +16,9 @@
 Pavel is adding extensive documentation to the Derby & Racer codebases, and has created a pull-request to merge at least the Derby documentation
  * https://github.com/irnc/derby/tree/add-docco-comments
  * https://github.com/irnc/racer/tree/add-docco-comments
+
+##Official Projects
+###[Derby Examples](https://github.com/codeparty/derby-examples)
+###[Racer](https://github.com/codeparty/racer)
+###[Racer DB Mongo](https://github.com/codeparty/racer-db-mongo)
+###[Derby UI Boot](https://github.com/codeparty/derby-ui-boot)
