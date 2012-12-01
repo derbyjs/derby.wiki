@@ -28,6 +28,10 @@ Pavel is adding extensive documentation to the Derby & Racer codebases, and has 
 
 ##Official Projects
 ###[Derby Examples](https://github.com/codeparty/derby-examples)
+Example applications for the Derby framework.
 ###[Racer](https://github.com/codeparty/racer)
+Racer is a realtime model synchronization engine for Node.js. It enables mutliple users to interact with the same data objects via sophisticated conflict detection and resolution algorithms. At the same time, it provides a simple object accessor and event interface for writing application logic.
 ###[Racer DB Mongo](https://github.com/codeparty/racer-db-mongo)
+MongoDB database plugin for Racer
 ###[Derby UI Boot](https://github.com/codeparty/derby-ui-boot)
+A Derby component library based on Twitter Bootstrap
