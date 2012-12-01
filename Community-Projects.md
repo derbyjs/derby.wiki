@@ -1,4 +1,4 @@
-##Plugins, Extensions, Components
+##Plugins, Extensions
 ###[derby-auth](https://github.com/lefnire/derby-auth)
 Provides authentication middleware (using Passport) for use in your Derby projects.
 ###[i18n](https://github.com/jamesknelson/derby-i18n)
