@@ -1,4 +1,4 @@
-These are just a few of the frequently asked questions. This is a work in progress. If your question is not answered here, please search over on the [Google Group](https://groups.google.com/forum/?fromgroups#!forum/derbyjs). If you don't see an existing an question, then ask your question. Please be as straightforward as possible, and provide any related code snippets.
+These are just a few of the frequently asked questions. This is a work in progress. If your question is not answered here, please search over on the [Google Group](https://groups.google.com/forum/?fromgroups#!forum/derbyjs). If you don't see an existing question, then let us know what is wrong. Please be as straightforward as possible, and provide any related code snippets.
 
 ## How do I integrate authentication?
 Check out [Lefnire](https://github.com/lefnire)'s [derby-auth](https://github.com/lefnire/derby-auth) module.
