@@ -7,3 +7,6 @@ Related Threads [1](https://groups.google.com/forum/?fromgroups#!topic/derbyjs/J
 
 ## How do I use MongoDB with DerbyJS?
 Use the [racer-db-mongo](https://github.com/codeparty/racer-db-mongo) module.
+
+## I want to query my database.
+The query system was given a major upheaval in a recent version of Derby. Check out the [Queries Readme](https://github.com/codeparty/racer/blob/master/lib/descriptor/query/README.md) for more information on implementing a query.
