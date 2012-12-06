@@ -10,9 +10,9 @@ Wrapper for DerbyJS refList
 
 ##Website Showcase
 ###[HabitRPG](https://habitrpg.com/)
-A habit tracker app which treats your goals like a Role Playing Game.
+A habit tracker app which treats your goals like a Role Playing Game - source code: https://github.com/lefnire/habitrpg/
 ###[Phish Vids](http://phishvids.com/)
-Interactive drill-down searching for Phish videos
+Interactive drill-down searching for Phish videos - source code: https://github.com/switz/phishvids
 ###[Bible Reading](http://bibliaolvaso.hu/ujforditas/1moz/1)
 Bible translation app.
 
