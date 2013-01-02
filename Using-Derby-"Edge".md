@@ -15,3 +15,4 @@ Your package.json file will look like this (also see [this working example](http
 }
 ```
 
+**Edit**: presently, you'll want to use use `"racer": "git://github.com/codeparty/racer#be4b807453"` until [this](https://github.com/codeparty/racer/commit/c4bd5fb44d97c4497f2a6c1a569526a0c8aa3a5f#commitcomment-2373304) is fixed.
