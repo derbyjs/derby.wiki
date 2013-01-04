@@ -15,6 +15,4 @@ Your package.json file will look like this (also see [this working example](http
 }
 ```
 
-**Edit**: Presently, you'll want to use use `"derby": "git://github.com/lefnire/derby#master"` until [this](https://github.com/codeparty/derby/issues/187) is fixed.
-
 **Windows users**, if you're having trouble see [this comment](https://github.com/codeparty/derby/issues/171#issuecomment-11859053).
