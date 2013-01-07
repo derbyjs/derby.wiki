@@ -15,4 +15,6 @@ Your package.json file will look like this (also see [this working example](http
 }
 ```
 
+**Note** If you're having `TEMPLATE ERROR`s (see [this issue](https://github.com/codeparty/derby/issues/187)), try using `"derby": "git://github.com/lefnire/derby#master"`
+
 **Windows users**, if you're having trouble see [this comment](https://github.com/codeparty/derby/issues/171#issuecomment-11859053).
