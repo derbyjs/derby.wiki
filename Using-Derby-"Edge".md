@@ -17,7 +17,8 @@ Your package.json file will look like this (also see [this working example](http
 
 **Windows users**, if you're having trouble see [this comment](https://github.com/codeparty/derby/issues/171#issuecomment-11859053).
 
-**Note** after switch to Edge re-install derby with command below
+
+Note after switch to Edge re-install derby with command below:
 ```
 rm -rf node_modules/derby
 npm install
