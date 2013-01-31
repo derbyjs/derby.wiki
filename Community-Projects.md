@@ -16,7 +16,7 @@ A habit tracker app which treats your goals like a Role Playing Game - source co
 ###[Phish Vids](http://phishvids.com/)
 Interactive drill-down searching for Phish videos - source code: https://github.com/switz/phishvids
 ###[Type4Fame](http://type4fame.com/)
-Multiplayer typing game - source code: https://github.com/cray0000/type4fame
+Multiplayer Typing Game - source code: https://github.com/cray0000/type4fame
 ###[Bible Reading](http://bibliaolvaso.hu/ujforditas/1moz/1)
 Bible translation app.
 
