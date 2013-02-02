@@ -18,8 +18,8 @@ Then run `rm -rf node_modules/derby && npm install`.
 
 **Windows users**, if you're having trouble see [this comment](https://github.com/codeparty/derby/issues/171#issuecomment-11859053).
 
-###Creating New Projects
+##Creating New Projects
 In order to use Edge for new projects with `derby new first-project`, you'll need to install Derby Edge globally `npm install -g git://github.com/codeparty/derby#master`, then edit your `package.json` as above. You may also hit some view binding syntax incompatibilities with new versions. Fogetaboutit - start with [Derby Boilerplate](https://github.com/switz/derby-boilerplate) instead, which will get you further faster.
 
-###New Dom Bindings Syntax
+##New Dom Bindings Syntax
 When using Edge, the Dom syntax as outlined in Derby's documentation won't work. Derby made a recent change in dom syntax, see [this file](https://github.com/codeparty/derby-examples/blob/ef5ed8582aa61404c058045b05d3a2e0c0c74421/widgets/views/app/index.html) for the details.
