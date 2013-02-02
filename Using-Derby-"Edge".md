@@ -2,7 +2,7 @@ Derby has a fairly spaced-out release cycle, and in order to keep up with the la
 
 To use Derby edge, you specify the Github URL in package.json (see [Git URLs as Dependencies](https://npmjs.org/doc/json.html#Git-URLs-as-Dependencies)). You'll also want to use Racer's Github repo to keep Derby & Racer in sync. (If Racer is specified in your own package.json, Derby will bypass it's own frozen 0.3.13 Racer install in favor or your top-level Racer install, [see this discussion](https://github.com/codeparty/derby/issues/187#issuecomment-11714327))
 
-Your package.json file will look like this (also see [this working example](https://github.com/lefnire/habitrpg/blob/master/package.json)):
+Edit your package.json file to look like this (also see [this working example](https://github.com/lefnire/habitrpg/blob/master/package.json)):
 
 ```javascript
 {
@@ -14,12 +14,9 @@ Your package.json file will look like this (also see [this working example](http
   ...
 }
 ```
+Then run `rm -rf node_modules/derby && npm install`.
 
 **Windows users**, if you're having trouble see [this comment](https://github.com/codeparty/derby/issues/171#issuecomment-11859053).
 
-
-Note after switch to Edge re-install derby with command below:
-```
-rm -rf node_modules/derby
-npm install
-```
+##Creating New Projects
+In order to use Edge for new projects with `derby new first-project`, you'll need to install Derby Edge globally `npm install -g git://github.com/codeparty/derby#master`, then edit your `package.json` as above. You may also hit some view binding syntax incompatibilities with new versions. Fogetaboutit - start with [Derby Boilerplate](https://github.com/switz/derby-boilerplate) instead, which will get you further faster.
