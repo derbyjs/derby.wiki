@@ -21,6 +21,8 @@ Multiplayer Typing Game - source code: https://github.com/cray0000/type4fame
 Bible translation app.
 
 ##Other
+###[Derby Boilerplate](https://github.com/switz/derby-boilerplate)
+A saner starting point for new projects than `derby new first-project`, see [Using Derby "Edge"](https://github.com/codeparty/derby/wiki/Using-Derby-%22Edge%22)
 ###[TodoMVC](https://github.com/addyosmani/todomvc/tree/gh-pages/labs/architecture-examples/derbyjs)
 MVC framework making it easy to write realtime, collaborative applications that run in both Node.js and browsers. Derby implementation.
 ###[Derby Goals](https://github.com/absoludity/derby-goals)
@@ -39,3 +41,7 @@ Racer is a realtime model synchronization engine for Node.js. It enables mutlipl
 MongoDB database plugin for Racer
 ###[Derby UI Boot](https://github.com/codeparty/derby-ui-boot)
 A Derby component library based on Twitter Bootstrap
+###[Saddle](https://github.com/codeparty/saddle)
+DOM bindings for Derby (still in development, we're not quite sure what it's for)
+###[Racer Util](https://github.com/codeparty/racer-util)
+Utility functions for racer (required by Racer, you likely won't use this yourself)
