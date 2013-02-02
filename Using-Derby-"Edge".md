@@ -2,7 +2,7 @@ Derby releases are far-between, and in order to keep up with the latest improvem
 
 To use Derby edge, you specify the Github URL in `package.json` (see [Git URLs as Dependencies](https://npmjs.org/doc/json.html#Git-URLs-as-Dependencies)). You'll also want to use Racer's Github repo to keep Derby & Racer in sync. (If Racer is specified in your own `package.json`, Derby will bypass it's own frozen 0.3.13 Racer install in favor or your top-level Racer install, [see this discussion](https://github.com/codeparty/derby/issues/187#issuecomment-11714327))
 
-Edit your `package.json` to look like this (also see [this working example](https://github.com/lefnire/habitrpg/blob/master/package.json)):
+Edit your `package.json` to look like this (see [this working example](https://github.com/switz/derby-boilerplate/blob/master/package.json)):
 
 ```javascript
 {
