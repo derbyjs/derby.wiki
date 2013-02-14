@@ -9,7 +9,7 @@ Edit your `package.json` to look like this (see [this working example](https://g
   ...
   "dependencies": {
     "derby": "git://github.com/codeparty/derby#master",
-    "racer": "git://github.com/codeparty/racer#master",
+    "racer": "git://github.com/SLaks/racer#master",
   }
   ...
 }
