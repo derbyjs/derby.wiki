@@ -14,7 +14,7 @@ Edit your `package.json` to look like this (see [this working example](https://g
   ...
 }
 ```
-Then run `rm -rf node_modules && npm install`.
+Then run `rm -rf node_modules && npm install`. (Presently recommending SLaks' fork of Racer, which provides many bug fixes and optimizations)
 
 **Windows users**, if you're having trouble see [this comment](https://github.com/codeparty/derby/issues/171#issuecomment-11859053).
 
