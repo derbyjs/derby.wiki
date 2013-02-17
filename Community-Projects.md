@@ -15,8 +15,6 @@ Wrapper for DerbyJS refList
 A habit tracker app which treats your goals like a Role Playing Game - source code: https://github.com/lefnire/habitrpg/
 ###[Phish Vids](http://phishvids.com/)
 Interactive drill-down searching for Phish videos - source code: https://github.com/switz/phishvids
-###[Unroll.me](http://unroll.me/)
-Unroll.me is the free and easy way to end unwanted subscriptions and rollup the rest into an organized overview made just for you
 ###[Type4Fame](http://type4fame.com/)
 Multiplayer Typing Game - source code: https://github.com/cray0000/type4fame
 ###[Bible Reading](http://bibliaolvaso.hu/ujforditas/1moz/1)
