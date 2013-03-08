@@ -6,8 +6,6 @@ If you have feedback, ideas, or suggestions, feel free to leave them below in th
 
 A guide to data persistance on MongoDB would be nice!
 
-Please allow, next to Stylus, for [Less](http://lesscss.org/) as an CSS styler.
-
 ##Pages
 ### [Community Projects](https://github.com/codeparty/derby/wiki/Community-Projects)
 ### [Using Derby "Edge"](https://github.com/codeparty/derby/wiki/Using-Derby-%22Edge%22)
