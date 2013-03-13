@@ -8,13 +8,13 @@ Edit your `package.json` to look like this (see [this working example](https://g
 {
   ...
   "dependencies": {
-    "derby": "git://github.com/codeparty/derby#master",
+    "derby": "git://github.com/Unroll-Me/derby#master",
     "racer": "git://github.com/SLaks/racer#master",
   }
   ...
 }
 ```
-Then run `rm -rf node_modules && npm install`. (Presently recommending SLaks' fork of Racer, which provides many bug fixes and optimizations)
+Then run `rm -rf node_modules && npm install`. Note: presently recommending SLaks' fork of Racer & Derby (Unroll-Me/Derby is SLaks), which provide huge bug fixes, optimizations, and new features.
 
 **Windows users**, if you're having trouble see [this comment](https://github.com/codeparty/derby/issues/171#issuecomment-11859053).
 
