@@ -14,7 +14,9 @@ Edit your `package.json` to look like this (see [this working example](https://g
   ...
 }
 ```
-Then run `rm -rf node_modules && npm install`. Note: presently recommending SLaks' fork of Racer & Derby (Unroll-Me/Derby is SLaks), which provide huge bug fixes, optimizations, and new features. Once they're merged into upstream, we'll edit this page back to `codeparty/racer#master` & `codeparty/derby#master`
+Then run `rm -rf node_modules && npm install`. Note: presently recommending SLaks' fork of Racer & Derby (Unroll-Me/Derby is also SLaks), which provide huge bug fixes, optimizations, and new features. Once they're fully merged into upstream, we'll edit this page back to `codeparty/racer#master` & `codeparty/derby#master`.  
+
+For more information, see the readmes at [SLaks/racer](https://github.com/SLaks/racer#readme) and [Unroll-Me/derby](https://github.com/Unroll-Me/derby#readme).
 
 **Windows users**, if you're having trouble see [this comment](https://github.com/codeparty/derby/issues/171#issuecomment-11859053).
 
