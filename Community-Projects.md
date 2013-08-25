@@ -9,8 +9,12 @@ Multi auto suggest component & code example for Derby
 Request data from racer server. Lets you use Racer's socket.io connection to call server functions from the client. Useful, for example, if you want to make an API request from your app at run-time, but it needs to be called from the server to bypass x-domain restrictions.
 ###[refList-wrapper](https://github.com/cjblomqvist/derby-refList-wrapper)
 Wrapper for DerbyJS refList
-###[derby-toast](https://github.com/ile/derby-toast)
-Notification messages (toasts) for Derby.
+
+###[derby-ui-toast](https://github.com/ile/derby-ui-toast)
+Notification messages (toasts)
+
+###[derby-ui-modal](https://github.com/ile/derby-ui-modal)
+Modal dialog
 
 ##Website Showcase
 ###[HabitRPG](https://habitrpg.com/)
