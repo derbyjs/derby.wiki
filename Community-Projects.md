@@ -16,6 +16,9 @@ Notification messages (toasts)
 ###[derby-ui-modal](https://github.com/ile/derby-ui-modal)
 Modal dialog
 
+###[derby-user](https://npmjs.org/package/derby-user)
+A user library for Derby
+
 ##Website Showcase
 ###[HabitRPG](https://habitrpg.com/)
 A habit tracker app which treats your goals like a Role Playing Game - source code: https://github.com/lefnire/habitrpg/
