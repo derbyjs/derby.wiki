@@ -3,7 +3,7 @@
 Provides authentication middleware (using Passport) for use in your Derby projects.
 ###[i18n](https://github.com/jamesknelson/derby-i18n)
 Simple filesystem-based i18n support for derby, a node.js MVC framework. It is planned to support interpolation and plurals in the near future.
-###[derby-autosuggest](https://github.com/1N50MN14/derby-autosuggest)
+###[derby-autosuggest](https://github.com/brianswisher/derby-autosuggest)
 Multi auto suggest component & code example for Derby
 ###[racer-server-request](https://github.com/rma4ok/racer-server-request)
 Request data from racer server. Lets you use Racer's socket.io connection to call server functions from the client. Useful, for example, if you want to make an API request from your app at run-time, but it needs to be called from the server to bypass x-domain restrictions.
