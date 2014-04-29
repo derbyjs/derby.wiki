@@ -19,6 +19,9 @@ Modal dialog
 ###[derby-user](https://npmjs.org/package/derby-user)
 A user library for Derby
 
+###[derby-datepicker](https://github.com/NAndreasson/derby-datepicker)
+A datepicker component for Derby
+
 ##Website Showcase
 ###[HabitRPG](https://habitrpg.com/)
 A habit tracker app which treats your goals like a Role Playing Game - source code: https://github.com/lefnire/habitrpg/
