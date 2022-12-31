@@ -9,3 +9,5 @@ A guide to data persistance on MongoDB would be nice!
 ##Pages
 ### [Community Projects](https://github.com/codeparty/derby/wiki/Community-Projects)
 ### [Frequently Asked Questions](https://github.com/codeparty/derby/wiki/Frequently-Asked-Questions)
+### [JS courses](https://skillcombo.com/topic/javascript/)
+
